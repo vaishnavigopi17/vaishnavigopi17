@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Vaishnavi Gopi   </h1>
+<h1 align="center">Hi 👋, I'm Vaishnavi G </h1>
 <h3 align="center">🚀 Aspiring Cyber Security Student</h3>
 
 ---
